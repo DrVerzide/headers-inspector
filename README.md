@@ -1,5 +1,9 @@
 # headers-inspector
 
+[![CI](https://github.com/DrVerzide/headers-inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/DrVerzide/headers-inspector/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)](https://www.python.org)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A CLI that audits a website's **HTTP security headers** and grades it **A–F**, in the spirit of [securityheaders.com](https://securityheaders.com) and Mozilla Observatory. Useful for hardening your own sites and for quick checks in CI.
 
 ## What it checks
